@@ -1,0 +1,355 @@
+/* =========================================
+   KFGC CONTACT PAGE — LIGHT & DARK THEMES
+========================================= */
+
+/* LIGHT THEME */
+body.contact-page-body {
+    --contact-bg: #f4f7fb;
+    --contact-card: #ffffff;
+    --contact-text: #17263b;
+    --contact-muted: #718096;
+    --contact-border: #e2e8f0;
+    --contact-heading: #071f3d;
+    --contact-gold: #f4c46b;
+    --contact-input: #f8fafc;
+    --contact-link: #0b477a;
+
+    background: var(--contact-bg);
+    color: var(--contact-text);
+    transition: background .3s ease, color .3s ease;
+}
+
+/* MAIN PAGE */
+body.contact-page-body .contact-page {
+    background: var(--contact-bg);
+    color: var(--contact-text);
+}
+
+/* HEADER */
+body.contact-page-body .header {
+    background: #071f3d;
+    color: white;
+    border-bottom: 3px solid #f4c46b;
+}
+
+/* BACK BUTTON */
+body.contact-page-body .back-button {
+    color: white;
+}
+
+/* SECTION HEADINGS */
+body.contact-page-body .section-title {
+    color: var(--contact-heading);
+    font-weight: 700;
+}
+
+body.contact-page-body .divider {
+    background: #d9a441;
+}
+
+/* CONTACT SECTIONS */
+body.contact-page-body .contact-section {
+    color: var(--contact-text);
+}
+
+/* INFORMATION CARDS */
+body.contact-page-body .info-card {
+    background: var(--contact-card);
+    color: var(--contact-text);
+    border: 1px solid var(--contact-border);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(8, 31, 61, .07);
+    transition: .3s ease;
+}
+
+body.contact-page-body .info-card h3 {
+    color: var(--contact-heading);
+    margin-bottom: 12px;
+}
+
+body.contact-page-body .info-card p {
+    color: var(--contact-muted);
+    line-height: 1.7;
+}
+
+body.contact-page-body .info-card a {
+    color: var(--contact-link);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* SOCIAL LINKS */
+body.contact-page-body .social-links {
+    color: var(--contact-muted);
+    line-height: 2.2;
+}
+
+body.contact-page-body .social-links a {
+    color: var(--contact-link);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* CONTACT FORM */
+body.contact-page-body .contact-form input,
+body.contact-page-body .contact-form textarea {
+    width: 100%;
+    background: var(--contact-input);
+    color: var(--contact-text);
+    border: 1px solid var(--contact-border);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+body.contact-page-body .contact-form input:focus,
+body.contact-page-body .contact-form textarea:focus {
+    border-color: #d9a441;
+    box-shadow: 0 0 0 3px rgba(217, 164, 65, .15);
+}
+
+body.contact-page-body .contact-form input::placeholder,
+body.contact-page-body .contact-form textarea::placeholder {
+    color: var(--contact-muted);
+}
+
+/* SEND BUTTON */
+body.contact-page-body .contact-form button {
+    background: #071f3d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+body.contact-page-body .contact-form button:hover {
+    background: #d9a441;
+    color: #071f3d;
+}
+
+/* MAP */
+body.contact-page-body .map-box {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid var(--contact-border);
+    box-shadow: 0 5px 20px rgba(8, 31, 61, .08);
+}
+
+/* FLOATING WHATSAPP */
+body.contact-page-body .floating-chat {
+    background: #25d366;
+    color: white;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .2);
+}
+
+/* FOOTER */
+body.contact-page-body .footer {
+    background: #071f3d;
+    color: #dce6f2;
+    border-top: 3px solid #d9a441;
+}
+
+
+/* =========================================
+   DARK THEME
+   Activated by body.dark
+========================================= */
+
+body.contact-page-body.dark {
+    --contact-bg: #071321;
+    --contact-card: #10243a;
+    --contact-text: #edf3fb;
+    --contact-muted: #a8b7ca;
+    --contact-border: #294058;
+    --contact-heading: #f4c46b;
+    --contact-gold: #f4c46b;
+    --contact-input: #0b1b2d;
+    --contact-link: #f4c46b;
+
+    background: var(--contact-bg);
+    color: var(--contact-text);
+}
+
+/* DARK MAIN PAGE */
+body.contact-page-body.dark .contact-page {
+    background: var(--contact-bg);
+    color: var(--contact-text);
+}
+
+/* DARK SECTIONS */
+body.contact-page-body.dark .contact-section {
+    background: transparent;
+    color: var(--contact-text);
+}
+
+/* DARK HEADINGS */
+body.contact-page-body.dark .section-title {
+    color: #f4c46b;
+}
+
+/* DARK INFORMATION CARDS */
+body.contact-page-body.dark .info-card {
+    background: #10243a !important;
+    color: #edf3fb !important;
+    border: 1px solid #294058;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .25);
+}
+
+body.contact-page-body.dark .info-card h3 {
+    color: #f4c46b;
+}
+
+body.contact-page-body.dark .info-card p {
+    color: #b9c8d9;
+}
+
+body.contact-page-body.dark .info-card a {
+    color: #f4c46b;
+}
+
+/* DARK SOCIAL LINKS */
+body.contact-page-body.dark .social-links {
+    color: #b9c8d9;
+}
+
+body.contact-page-body.dark .social-links a {
+    color: #f4c46b;
+}
+
+/* DARK FORM */
+body.contact-page-body.dark .contact-form input,
+body.contact-page-body.dark .contact-form textarea {
+    background: #0b1b2d !important;
+    color: #edf3fb !important;
+    border: 1px solid #294058;
+}
+
+body.contact-page-body.dark .contact-form input::placeholder,
+body.contact-page-body.dark .contact-form textarea::placeholder {
+    color: #8fa3bb;
+}
+
+/* DARK SEND BUTTON */
+body.contact-page-body.dark .contact-form button {
+    background: #f4c46b;
+    color: #071f3d;
+}
+
+/* DARK MAP BORDER */
+body.contact-page-body.dark .map-box {
+    border-color: #294058;
+}
+
+/* DARK FOOTER */
+body.contact-page-body.dark .footer {
+    background: #071f3d;
+    color: #dce6f2;
+}
+
+/* DARK DIVIDER */
+body.contact-page-body.dark .divider {
+    background: #f4c46b;
+}
+/* =====================================
+   KFGC CONTACT — LOGO STYLING
+===================================== */
+
+body.contact-page-body .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 85px;
+    padding: 12px 20px;
+}
+
+body.contact-page-body .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+}
+
+body.contact-page-body .logo img {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+    border-radius: 50%;
+    padding: 4px;
+    background: #ffffff;
+    border: 2px solid #f4c46b;
+    box-shadow: 0 3px 12px rgba(0,0,0,.2);
+}
+
+/* =====================================
+   FLOATING WHATSAPP BUTTON
+===================================== */
+
+body.contact-page-body .floating-chat {
+    position: fixed;
+    right: 20px;
+    bottom: 25px;
+    z-index: 9999;
+
+    width: 58px;
+    height: 58px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #25d366;
+    color: #ffffff;
+
+    font-size: 27px;
+    font-weight: bold;
+    text-decoration: none;
+
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,.25);
+
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+}
+
+body.contact-page-body .floating-chat:hover {
+    transform: scale(1.1);
+    box-shadow: 0 7px 22px rgba(0,0,0,.35);
+}
+
+/* DARK MODE LOGO */
+body.contact-page-body.dark .logo img {
+    background: #10243a;
+    border-color: #f4c46b;
+}
+
+/* DARK MODE FLOATING BUTTON */
+body.contact-page-body.dark .floating-chat {
+    background: #128c50;
+    color: #ffffff;
+    border-color: #f4c46b;
+}
+
+/* MOBILE ADJUSTMENT */
+@media (max-width: 480px) {
+    body.contact-page-body .logo img {
+        width: 55px;
+        height: 55px;
+    }
+
+    body.contact-page-body .floating-chat {
+        width: 54px;
+        height: 54px;
+        right: 15px;
+        bottom: 18px;
+        font-size: 25px;
+    }
+}
