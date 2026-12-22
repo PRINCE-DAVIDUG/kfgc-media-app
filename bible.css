@@ -492,58 +492,6 @@ button {
     transform: translateX(-50%) translateY(0);
 }
 
-/* DARK THEME REFINEMENTS */
-
-html[data-theme="dark"] .topbar {
-    background: #08203a;
-    border-color: #29435c;
-}
-
-html[data-theme="dark"] .brand {
-    color: white;
-}
-
-html[data-theme="dark"] .bottom-nav {
-    background: #08203a;
-    border-color: #29435c;
-}
-
-html[data-theme="dark"] .nav-item {
-    color: #b7c4d3;
-}
-
-html[data-theme="dark"] .nav-item.active {
-    color: #e5ae45;
-}
-
-html[data-theme="dark"] .content-card {
-    background: #142b40;
-    border-color: #29435c;
-}
-
-html[data-theme="dark"] .verse-actions-card {
-    background: #142b40;
-    border-color: #29435c;
-}
-
-html[data-theme="dark"] .action {
-    background: #19364f;
-    color: white;
-}
-
-html[data-theme="dark"] .plan-card {
-    background: #142b40;
-    border-color: #29435c;
-}
-
-html[data-theme="dark"] .plan-card h3 {
-    color: white;
-}
-
-html[data-theme="dark"] #content {
-    color: white;
-}
-
 /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 480px) {
@@ -620,4 +568,297 @@ html[data-theme="dark"] #content {
     .nav-icon {
         font-size: 19px;
     }
+}
+/* ==========================================
+KFGC BIBLE COMMUNITY
+PREMIUM DARK THEME
+========================================== */
+
+body.dark {
+
+--bg: #071321;
+--surface: #102238;
+--surface-2: #19334c;
+
+--text: #edf2f8;
+--muted: #a9b8c9;
+
+--navy: #071f3d;
+--gold: #e5ae45;
+
+--border: #29435c;
+
+--shadow: 0 5px 22px rgba(0,0,0,.22);
+
+--input-bg: #0b1c2e;
+
+background: var(--bg) !important;
+color: var(--text) !important;
+
+}
+
+/* APP BACKGROUND */
+
+body.dark,
+body.dark .app,
+body.dark #homePage,
+body.dark #prayerPage,
+body.dark #devotionPage,
+body.dark #planPage,
+body.dark #biblePage,
+body.dark #plansPage,
+body.dark #newPlanPage {
+
+background: var(--bg) !important;
+color: var(--text) !important;
+
+}
+
+/* HEADER */
+
+body.dark .topbar {
+
+background: #0b2038 !important;
+border-bottom: 1px solid var(--border);
+
+}
+
+body.dark .brand {
+color: white !important;
+}
+
+body.dark .brand span {
+color: var(--gold) !important;
+}
+
+/* HEADINGS */
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4,
+body.dark .welcome {
+
+color: #ffffff !important;
+
+}
+
+/* PARAGRAPHS */
+
+body.dark p {
+color: var(--muted);
+}
+
+/* VERSE CARD */
+
+body.dark .verse-card {
+
+background: linear-gradient(
+    135deg,
+    #102b48,
+    #162b42
+) !important;
+
+border: 1px solid var(--border);
+border-left: 4px solid var(--gold);
+
+color: white !important;
+
+}
+
+body.dark .verse-label,
+body.dark .reference {
+
+color: var(--gold) !important;
+
+}
+
+body.dark .verse-text {
+color: white !important;
+}
+
+/* CONTENT CARDS */
+
+body.dark .content-card,
+body.dark .verse-actions-card,
+body.dark .plan-card {
+
+background: var(--surface) !important;
+
+color: var(--text) !important;
+
+border: 1px solid var(--border) !important;
+
+box-shadow: var(--shadow);
+
+}
+
+body.dark .card-title,
+body.dark .plan-card h3 {
+
+color: white !important;
+
+}
+
+body.dark .eyebrow,
+body.dark .duration {
+
+color: var(--muted) !important;
+
+}
+
+/* ACTION BUTTONS */
+
+body.dark .action {
+
+background: var(--surface-2) !important;
+
+color: white !important;
+
+border: 1px solid var(--border);
+
+}
+
+body.dark .action .symbol {
+color: var(--gold) !important;
+}
+
+body.dark .action.active {
+
+background: #45351b !important;
+color: #ffd36c !important;
+
+}
+
+/* PILLS */
+
+body.dark .pill {
+
+background: #253b50 !important;
+color: var(--gold) !important;
+
+}
+
+/* BIBLE READER */
+
+body.dark #heading {
+color: var(--gold) !important;
+}
+
+body.dark #content {
+color: #edf2f8 !important;
+line-height: 2;
+}
+
+body.dark #content p {
+color: #e0e8f1 !important;
+}
+
+body.dark #status,
+body.dark #audioStatus {
+color: var(--gold) !important;
+}
+
+/* INPUTS */
+
+body.dark input,
+body.dark textarea,
+body.dark select {
+
+background: var(--input-bg) !important;
+
+color: white !important;
+
+border: 1px solid var(--border) !important;
+
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder {
+color: #8799ad !important;
+}
+
+body.dark select option {
+background: var(--surface);
+color: white;
+}
+
+/* BUTTONS */
+
+body.dark #biblePage button,
+body.dark #prayerPage button,
+body.dark #devotionPage button,
+body.dark #planPage button,
+body.dark #plansPage button,
+body.dark #newPlanPage button {
+
+border-color: var(--border);
+
+}
+
+body.dark #prayerPage > button,
+body.dark #devotionPage > button,
+body.dark #planPage > button,
+body.dark #newPlanPage > div > button {
+
+background: var(--surface-2) !important;
+color: white !important;
+
+}
+
+/* BOTTOM NAVIGATION */
+
+body.dark .bottom-nav {
+
+background: #0b2038 !important;
+
+border-top: 1px solid var(--border) !important;
+
+}
+
+body.dark .nav-item {
+
+background: transparent !important;
+
+color: #91a3b8 !important;
+
+}
+
+body.dark .nav-item.active {
+
+color: var(--gold) !important;
+
+}
+
+/* TOAST */
+
+body.dark .toast {
+
+background: var(--gold) !important;
+color: #071321 !important;
+
+}
+
+/* IMAGES */
+
+body.dark .thumb {
+border: 1px solid var(--border);
+}
+
+/* TRANSITIONS */
+
+body,
+.app,
+.topbar,
+.bottom-nav,
+.content-card,
+.verse-card,
+.verse-actions-card,
+.plan-card {
+
+transition:
+    background .3s ease,
+    color .3s ease,
+    border-color .3s ease;
+
 }
